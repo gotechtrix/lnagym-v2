@@ -95,7 +95,7 @@
       <a href="/contact">Contact</a>
     </nav>
     <div class="header-cta">
-      <a class="header-phone" href="tel:+19167511979">916.751.1979</a>
+      <a class="header-phone" href="tel:+19167511979">(916) 751-1979</a>
       <a class="btn btn-volt" href="/book">Book a Free Trial</a>
     </div>
     <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -132,7 +132,7 @@
       <div class="reveal">
         <h2 style="font-size:1.5rem">How It Works</h2>
         <div class="steps" style="grid-template-columns:1fr">
-          <div class="step"><h3>Pick a Time</h3><p>Choose any open slot in the calendar. Booking takes about 60 seconds.</p></div>
+          <div class="step"><h3>Pick a Time</h3><p>Choose a day and class time in the scheduler. It takes about 60 seconds.</p></div>
           <div class="step"><h3>Sign the Waiver</h3><p>One quick <a href="/waiver">online waiver</a> covers you and your kids.</p></div>
           <div class="step"><h3>Show Up &amp; Play</h3><p>Closed-toe athletic shoes, comfy clothes, water bottle. Coaches handle the rest.</p></div>
         </div>
@@ -141,11 +141,25 @@
           <blockquote><p>"We booked the free class on a whim. Three months later my son has a favorite obstacle, a best friend from class, and biceps. Ha!"</p></blockquote>
           <figcaption>Sarah M. <span>Roseville mom</span></figcaption>
         </figure>
-        <p class="muted" style="margin-top:1.2rem">Questions before you book? Call or text <a href="tel:+19167511979">916.751.1979</a>.</p>
+        <p class="muted" style="margin-top:1.2rem">Questions before you book? Call or text <a href="tel:+19167511979">(916) 751-1979</a>.</p>
       </div>
       <div class="reveal">
-        <div class="embed-shell">
-          <iframe class="embed-frame" src="https://app.acuityscheduling.com/schedule.php?owner=15594616&amp;calendarID=2094655" style="height:900px" title="Book a free trial ninja class — scheduling calendar"></iframe>
+        <div class="booker" id="booking-widget">
+          <div class="bk-picker">
+            <h3>Pick a Day &amp; Time</h3>
+            <p class="bk-sub">Choose a day this week, tap a class time, and reserve your ninja's free trial spot.</p>
+            <div class="bk-days" role="group" aria-label="Choose a day"></div>
+            <div class="bk-slots" role="group" aria-label="Choose a class time"></div>
+            <button type="button" class="btn btn-volt btn-lg btn-block bk-reserve" disabled>⚡ Reserve My Free Trial</button>
+          </div>
+          <div class="bk-success" hidden>
+            <span class="bk-check" aria-hidden="true">✓</span>
+            <h3 tabindex="-1">You're On the Course!</h3>
+            <p class="bk-success-detail" style="color:var(--white);font-weight:700"></p>
+            <p class="muted">This is a preview of our new online booking — your spot isn't locked in yet. Call or text <a href="tel:+19167511979">(916) 751-1979</a> and we'll confirm this exact time for you today.</p>
+            <a class="btn btn-volt" href="tel:+19167511979">Call or Text (916) 751-1979</a>
+          </div>
+          <p class="bk-note">Live booking opens here soon — call or text <a href="tel:+19167511979">(916) 751-1979</a> to book today.</p>
         </div>
       </div>
     </div>
@@ -156,7 +170,7 @@
       <p class="muted" style="max-width:560px;margin:0 auto 1.5rem">The first class is free. Book a time, sign the waiver, and show up in closed-toe shoes — we'll handle the rest.</p>
       <div class="hero-ctas">
         <a class="btn btn-volt btn-lg" href="/book">⚡ Book a FREE Trial Class</a>
-        <a class="btn btn-ghost btn-lg" href="tel:+19167511979">Call 916.751.1979</a>
+        <a class="btn btn-ghost btn-lg" href="tel:+19167511979">Call (916) 751-1979</a>
       </div>
     </div>
   </section>
@@ -200,7 +214,7 @@
         <h4>Visit Us</h4>
         <ul>
           <li>380 Roseville Sq<br>Roseville, CA 95678</li>
-          <li><a href="tel:+19167511979">916.751.1979</a></li>
+          <li><a href="tel:+19167511979">(916) 751-1979</a></li>
           <li><a href="mailto:info@lightningninjaacademy.com">info@lightningninjaacademy.com</a></li>
           <li>Mon–Sat: 10am–8pm<br>Sun: Closed</li>
         </ul>
@@ -215,7 +229,7 @@
 
 <div class="cta-bar">
   <a class="btn btn-volt" href="/book">⚡ Book a FREE Trial Class</a>
-  <a class="btn btn-dark btn-call" href="tel:+19167511979" aria-label="Call Lightning Ninja Academy at 916.751.1979">📞</a>
+  <a class="btn btn-dark btn-call" href="tel:+19167511979" aria-label="Call Lightning Ninja Academy at (916) 751-1979">📞</a>
 </div>
 
 </body>
