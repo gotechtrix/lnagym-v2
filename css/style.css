@@ -322,9 +322,9 @@ strong { color: var(--white); }
 
 /* ---------- Info lists ---------- */
 .check-list { list-style: none; padding: 0; margin: 0 0 1.2rem; display: grid; gap: .55rem; }
-.check-list li { display: flex; gap: .6rem; align-items: flex-start; color: #d5ddef; }
-.check-list li::before { content: "⚡"; flex-shrink: 0; color: var(--volt); font-size: .85rem; margin-top: .15rem; }
-.x-list li::before { content: "✕"; color: var(--danger); font-weight: 800; }
+.check-list li { display: block; position: relative; padding-left: 1.55em; color: #d5ddef; }
+.check-list li::before { content: "⚡"; position: absolute; left: 0; top: .18em; color: var(--volt); font-size: .85rem; }
+.x-list li::before { content: "✕"; color: var(--danger); font-weight: 800; font-size: 1rem; top: .1em; }
 
 .notice {
   background: rgba(255, 214, 10, .07); border: 1px solid rgba(255, 214, 10, .35);
@@ -590,3 +590,107 @@ strong { color: var(--white); }
 @media (max-width: 480px) {
   .bk-days { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* ==========================================================================
+   Rev 2 — v1-parity nav (dropdowns), why-list, Google badge, flyer, chips
+   ========================================================================== */
+
+/* Desktop dropdown nav */
+.main-nav { align-items: center; }
+.main-nav > a { white-space: nowrap; }
+.nav-item { position: relative; display: inline-flex; align-items: center; }
+.nav-item > a {
+  color: var(--white); font-weight: 600; font-size: 1rem;
+  padding: .5rem .05rem .5rem .6rem; border-radius: 8px; white-space: nowrap;
+}
+.nav-item > a:hover, .nav-item > a[aria-current="page"] { color: var(--volt); text-decoration: none; }
+.drop-caret {
+  background: none; border: 0; cursor: pointer;
+  padding: .5rem .55rem .5rem .3rem; display: inline-flex; align-items: center;
+}
+.drop-caret::after {
+  content: ""; width: 7px; height: 7px;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform .18s ease, border-color .18s ease;
+}
+.nav-item:hover .drop-caret::after,
+.nav-item[data-open="true"] .drop-caret::after { border-color: var(--volt); }
+.drop-menu {
+  position: absolute; top: 100%; left: 0; z-index: 60;
+  min-width: 200px; padding: .5rem;
+  display: none; flex-direction: column; gap: .1rem;
+  background: var(--ink-2); border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: var(--shadow-lift);
+}
+.drop-menu::before { content: ""; position: absolute; top: -.6rem; left: 0; right: 0; height: .65rem; }
+.nav-item:hover .drop-menu,
+.nav-item:focus-within .drop-menu,
+.nav-item[data-open="true"] .drop-menu { display: flex; }
+.drop-menu a {
+  color: var(--white); font-weight: 600; font-size: 1rem;
+  padding: .5rem .75rem; border-radius: 8px; white-space: nowrap;
+}
+.drop-menu a:hover { background: rgba(255, 214, 10, .1); color: var(--volt); text-decoration: none; }
+
+/* Mobile nav groups (details accordions) */
+.mobile-nav .m-group { border-bottom: 1px solid rgba(148, 170, 220, .08); }
+.mobile-nav .m-group summary {
+  list-style: none; display: flex; justify-content: space-between; align-items: center;
+  color: var(--white); font-weight: 700; font-size: 1.05rem;
+  padding: .75rem .25rem; min-height: 48px; cursor: pointer;
+}
+.mobile-nav .m-group summary::-webkit-details-marker { display: none; }
+.mobile-nav .m-group summary::after {
+  content: ""; width: 8px; height: 8px; margin-right: .4rem;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg); transition: transform .18s ease;
+}
+.mobile-nav .m-group[open] summary { color: var(--volt); }
+.mobile-nav .m-group[open] summary::after { transform: rotate(225deg); border-color: var(--volt); }
+.mobile-nav .m-group a {
+  padding: .55rem .25rem .55rem 1.25rem; border-bottom: 0;
+  font-weight: 600; font-size: 1rem; color: #d5ddef;
+}
+.mobile-nav .m-group:last-of-type a { border-bottom: 0; }
+
+/* Home "why LNA" list — one flowing unit per item, generous spacing */
+.why-list { list-style: none; padding: 0; margin: 0 0 1.8rem; display: grid; gap: 1.15rem; }
+.why-list li { position: relative; padding-left: 1.75rem; color: #d5ddef; }
+.why-list li::before {
+  content: "⚡"; position: absolute; left: 0; top: .14em;
+  color: var(--volt); font-size: .95rem;
+}
+.why-list strong { color: var(--white); }
+
+/* "5.0 ★ on Google" badge for real reviews */
+.g-badge {
+  display: inline-flex; align-items: center; gap: .35rem;
+  margin-top: .5rem; padding: .16rem .7rem; border-radius: 999px;
+  background: rgba(255, 214, 10, .08); border: 1px solid rgba(255, 214, 10, .38);
+  color: var(--volt); font-size: 1rem; font-weight: 700; white-space: nowrap;
+}
+.g-badge:hover { border-color: var(--volt); text-decoration: none; }
+.quote-card figcaption .g-badge { display: inline-flex; margin-left: .15rem; vertical-align: middle; }
+
+/* "What We Offer" flyer — uncropped, natural aspect ratio */
+.flyer-figure { margin: 0; text-align: center; }
+.flyer-figure img {
+  width: 100%; max-width: 540px; height: auto; margin-inline: auto;
+  border-radius: var(--radius); border: 1px solid var(--line);
+  object-fit: unset; /* never crop the flyer */
+}
+.flyer-figure figcaption { color: var(--muted); font-size: 1rem; margin-top: .8rem; }
+
+/* Anchor chips (events / training section jump nav) */
+.anchor-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.2rem; }
+.anchor-chips a {
+  display: inline-flex; align-items: center; min-height: 42px; padding: .35rem 1.05rem;
+  border-radius: 999px; border: 1px solid var(--line); background: var(--ink-3);
+  color: var(--white); font-weight: 700; font-size: 1rem;
+}
+.anchor-chips a:hover { border-color: var(--volt); color: var(--volt); text-decoration: none; }
+
+/* Portal button stack (temp-customer-portal / sign_up) */
+.portal-links { display: grid; gap: .8rem; max-width: 460px; margin-inline: auto; }
+.portal-links .btn { width: 100%; }

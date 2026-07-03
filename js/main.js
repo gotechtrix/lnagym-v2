@@ -18,13 +18,42 @@
     });
   }
 
-  /* Mark current page in nav */
+  /* Mark current page in nav (skip in-page anchor links) */
   var path = window.location.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
   document.querySelectorAll(".main-nav a, .mobile-nav a").forEach(function (a) {
     var href = a.getAttribute("href");
-    if (!href) return;
+    if (!href || href.indexOf("#") !== -1) return;
     var clean = href.replace(/\.html$/, "").replace(/\/$/, "") || "/";
     if (clean === path) a.setAttribute("aria-current", "page");
+  });
+
+  /* Desktop dropdown menus — caret click/keyboard toggle (hover is CSS) */
+  function closeAllDrops() {
+    document.querySelectorAll('.nav-item[data-open="true"]').forEach(function (item) {
+      item.setAttribute("data-open", "false");
+      var c = item.querySelector(".drop-caret");
+      if (c) c.setAttribute("aria-expanded", "false");
+    });
+  }
+  document.querySelectorAll(".nav-item").forEach(function (item) {
+    var caret = item.querySelector(".drop-caret");
+    if (!caret) return;
+    caret.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var wasOpen = item.getAttribute("data-open") === "true";
+      closeAllDrops();
+      if (!wasOpen) {
+        item.setAttribute("data-open", "true");
+        caret.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest(".nav-item")) return;
+    closeAllDrops();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeAllDrops();
   });
 
   /* Scroll reveal */

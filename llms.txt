@@ -4,31 +4,36 @@
 
 Key facts:
 - Location: 380 Roseville Sq, Roseville, CA 95678 (corner unit of the Trader Joe's shopping center; park in the rear lot)
-- Phone: 916.751.1979 · Email: info@lightningninjaacademy.com
+- Phone: (916) 751-1979 (call or text) · Email: info@lightningninjaacademy.com
 - Hours: Monday–Saturday 10am–8pm; closed Sunday except special events and birthday parties
 - Service area: Roseville, Rocklin, Citrus Heights, Granite Bay and the greater Sacramento area
-- First class is FREE for new students (book at /book)
+- First class is FREE for new students (book at /booknow)
 - Closed-toe athletic shoes are required for all activities (no sandals or Crocs)
 
 Pricing (2026):
 - Free trial class: $0
+- Weekly ninja classes (age groups 5–6, 7–9, 10–12, 13+; 50 minutes): $156/month once a week, $280/month twice a week
 - Summer Lightning Flash Pass (ninja classes, valid Jun 1–Aug 15, 2026): 5 classes $210, 10 classes $378
-- Open gym (1 hour, ages 5+): $25 drop-in, $200 for 10 visits, $375 for 20 visits; adult must stay on site for ages 5–12
+- Open gym (1 hour, ages 5+): $25 per visit, $200 for a 10-visit punchcard, $375 for a 20-visit punchcard; adult must stay on site for ages 5–12; typical times Mon/Tue/Thu 10am–2pm & 6–7pm, Wed 12–2pm & 6–7pm, subject to availability
 - Summer camps (ages 5–12, half-day; June 9–11, July 21–23, Aug 4–6, 2026): $210 per session
 - Birthday parties (private gym, up to 16 guests, coach-hosted, 90 minutes): $525 flat, +$10 per extra guest up to 24
-- Private lessons: $100/hour (sibling trains at 50% off)
-- Perks: free LNA shirt at first enrollment, sibling discounts, 10% off a second weekly class
+- Private lessons (60 minutes, one-on-one): $100, add one sibling for $50 more
+- Perks: free LNA shirt at first enrollment, sibling discounts on classes, 10% off a second weekly class, member pricing on parties, early access & discounts for camps and special events
 
-Programs: weekly ninja classes (age-based, 50 minutes), open gym, Mini Ninja (ages 3–4), Homeschool P.E. (ages 5–17), Elite Training (15+), private lessons, field trips and corporate events.
+Programs: weekly ninja classes (age-based, 50 minutes), open gym, Mini Ninja (ages 3–4), Homeschool P.E. (ages 5–17), Elite Training (15+), private lessons, birthday parties, summer camps, field trips and group events. Competitions (UNAA, World Ninja League) anticipated beginning fall 2026.
 
 ## Pages
 - [Home](https://lnagym-v2.pages.dev/): overview of programs and the gym
-- [Programs](https://lnagym-v2.pages.dev/programs): classes, open gym, private lessons, specialty programs
-- [Pricing](https://lnagym-v2.pages.dev/pricing): full price list
-- [Summer Camps](https://lnagym-v2.pages.dev/camps): 2026 dates and registration
-- [Birthday Parties](https://lnagym-v2.pages.dev/birthday-parties): private-gym parties, $525
-- [Book a Free Trial](https://lnagym-v2.pages.dev/book): free trial class scheduling
-- [FAQ](https://lnagym-v2.pages.dev/faq): prices, ages, what to wear, policies
+- [Training](https://lnagym-v2.pages.dev/training): classes, open gym, private lessons, specialty programs and full pricing
+- [Events](https://lnagym-v2.pages.dev/events): birthday parties, summer camps, competitions, field trips, special events
+- [Book a Free Trial](https://lnagym-v2.pages.dev/booknow): free trial class scheduling
+- [Sign Up](https://lnagym-v2.pages.dev/sign_up): how to enroll, all offerings and prices
 - [Schedule](https://lnagym-v2.pages.dev/schedule): weekly calendar and live booking portal
-- [About](https://lnagym-v2.pages.dev/about): the Davis family story, coaches, facility, directions
+- [FAQ](https://lnagym-v2.pages.dev/faq): prices, ages, what to wear, policies — 68 answers
+- [About Us](https://lnagym-v2.pages.dev/about-us): coaches, facility, address, hours, parking
+- [Our Story](https://lnagym-v2.pages.dev/our_story): the Davis family story
+- [Work With Us](https://lnagym-v2.pages.dev/work_with_us): coaching and admin jobs
+- [Waiver](https://lnagym-v2.pages.dev/waiver): sign the release of liability online
+- [Customer Portal](https://lnagym-v2.pages.dev/temp-customer-portal): account, booking and store links
 - [Contact](https://lnagym-v2.pages.dev/contact): phone, email, forms, map
+- [Summer Special](https://lnagym-v2.pages.dev/summer): free class + Flash Pass promo
